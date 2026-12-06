@@ -47,6 +47,15 @@ SMS-Spam-Classification/
 ├── SMSSpamCollection.csv
 └── requirements.txt
 ```
+## Model Performance
+
+| Model | Accuracy | Precision | Recall | F1-score |
+|---|---:|---:|---:|---:|
+| Naive Bayes | 90.34% | 57.79% | 87.79% | 69.70% |
+| Linear SVM | 99.03% | 98.40% | 93.89% | 96.09% |
+
+Linear SVM achieved the best performance across all evaluation
+metrics, with an accuracy of 99.03% and an F1-score of 96.09%.
 
 ## How to Run
 
